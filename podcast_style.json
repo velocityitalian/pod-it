@@ -1,0 +1,31 @@
+{
+ "brand": "VELOCITY ITALIAN",
+ "language": "Italian",
+ "native_label": "ITALIANO",
+ "level": "A2",
+ "speaking": "parla",
+ "listening": "ascolta",
+ "host1": "GIULIA",
+ "host2": "MATTEO",
+ "site": "velocityitalian.com",
+ "accent": [
+  190,
+  242,
+  100
+ ],
+ "accent2": [
+  60,
+  160,
+  70
+ ],
+ "text_keys": [
+  "italian",
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "it"
+}
